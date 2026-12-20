@@ -1,0 +1,62 @@
+{
+  "total": 2377,
+  "paths": 2344,
+  "counts": {
+    "field": 114,
+    "water drop": 102,
+    "clock": 73,
+    "distant train": 3,
+    "paper nearby": 54,
+    "paper": 331,
+    "rice": 11,
+    "resonant": 297,
+    "passing train": 8,
+    "crossing": 222,
+    "fly past": 153,
+    "near screen": 32,
+    "water spray": 70,
+    "metal": 118,
+    "embers": 32,
+    "high reflections": 30,
+    "between shores": 29,
+    "through water": 9,
+    "thunder": 31,
+    "resonance": 4,
+    "chains": 16,
+    "footsteps": 102,
+    "silk": 39,
+    "jewels": 171,
+    "wing": 93,
+    "wing overhead": 45,
+    "crane flock": 119,
+    "other train": 2,
+    "bronze": 2,
+    "scales rising": 8,
+    "dragon breath": 1,
+    "dragon arc": 8,
+    "dragon turn": 1,
+    "dawn": 14
+  },
+  "dry_checks": 12,
+  "hrir": "SADIE II D1 / 48 kHz / 256 tap / University of York",
+  "block": 256,
+  "hop": 128,
+  "origin": 110,
+  "levels": {
+    "LUFS": -16.6681369281453,
+    "LRA": 12.596401031400841,
+    "maxM": -10.703950901775903,
+    "at": 307.5,
+    "maxS": -11.922267966563908,
+    "peak": [
+      -1.9415956735610962,
+      -1.9438269138336182
+    ]
+  },
+  "limiting": {
+    "before": 1.0213871002197266,
+    "reduction": 2.9713871479034424,
+    "duty": 0.008187482942743868
+  },
+  "sha256": "93d62779ba37f9b6ed83c467e180a223419dbb7c4b1ff434166b0dc9514850e7"
+}

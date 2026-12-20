@@ -1,0 +1,21 @@
+#!/bin/zsh
+# Run here beside the edit. Keep a log plus a locally reviewable proxy.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+tag="$(printf "%02d" $1)_$2"
+if [[ ${COMPILE:-1} == 1 ]];then
+  src/studio sync
+  if [[ ${PIN:-0} == 1 ]];then
+    test -s "cache/pinned/$tag/shots.h"
+    src/studio send "cache/pinned/$tag/" src/render/
+  fi
+  src/studio go 'src/render/compile.sh'
+elif [[ ${COMPILE:-1} == code ]];then
+  src/studio code
+fi
+args="${(j: :)@}"
+src/studio go "caffeinate -i src/render/reel.sh $args > log/$tag.log 2>&1" || { src/studio go "tail -15 log/$tag.log";exit 1; }
+src/studio get "log/$tag.log" "log/$tag.log"
+tail -15 "log/$tag.log"
+src/studio get "review/$tag.mp4" "test/$tag.mp4"
+.venv/bin/python src/qa/screen.py "test/$tag.mp4" "$((960*$1))" |tee "log/${tag}_qc.txt"

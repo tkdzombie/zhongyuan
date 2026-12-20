@@ -1,0 +1,779 @@
+{
+ "meta": {
+  "title": "中元 · 一灯归",
+  "album": "中元 · 一灯归",
+  "genre": "三维动画",
+  "comment": "农历七月半。一只纸鹤，替一个想家的人过江。"
+ },
+ "shots": [
+  {
+   "start": 0,
+   "length": 160,
+   "shot": "A01",
+   "name": "雨窗与远车"
+  },
+  {
+   "start": 160,
+   "length": 120,
+   "shot": "A02",
+   "name": "新米落碗"
+  },
+  {
+   "start": 280,
+   "length": 120,
+   "shot": "A03",
+   "name": "空椅"
+  },
+  {
+   "start": 400,
+   "length": 160,
+   "shot": "A04",
+   "name": "七月半的信"
+  },
+  {
+   "start": 560,
+   "length": 160,
+   "shot": "A05",
+   "name": "合影"
+  },
+  {
+   "start": 720,
+   "length": 120,
+   "shot": "A06",
+   "name": "朱砂一点"
+  },
+  {
+   "start": 840,
+   "length": 120,
+   "shot": "A07",
+   "name": "一扇窗"
+  },
+  {
+   "start": 960,
+   "length": 150,
+   "shot": "B01",
+   "name": "潮湿的山城"
+  },
+  {
+   "start": 1110,
+   "length": 90,
+   "shot": "B02",
+   "name": "越过玻璃塔"
+  },
+  {
+   "start": 1200,
+   "length": 120,
+   "shot": "B03",
+   "name": "列车过江"
+  },
+  {
+   "start": 1320,
+   "length": 60,
+   "shot": "B04",
+   "name": "轮轨"
+  },
+  {
+   "start": 1380,
+   "length": 120,
+   "shot": "B05",
+   "name": "桥索扇开"
+  },
+  {
+   "start": 1500,
+   "length": 90,
+   "shot": "B06",
+   "name": "江阶"
+  },
+  {
+   "start": 1590,
+   "length": 90,
+   "shot": "B07",
+   "name": "伞下"
+  },
+  {
+   "start": 1680,
+   "length": 90,
+   "shot": "B08",
+   "name": "将熄的灯"
+  },
+  {
+   "start": 1770,
+   "length": 150,
+   "shot": "B09",
+   "name": "第一盏灯"
+  },
+  {
+   "start": 1920,
+   "length": 144,
+   "shot": "C01",
+   "name": "载鹤"
+  },
+  {
+   "start": 2064,
+   "length": 96,
+   "shot": "C02",
+   "name": "贴水穿灯"
+  },
+  {
+   "start": 2160,
+   "length": 96,
+   "shot": "C03",
+   "name": "灯流"
+  },
+  {
+   "start": 2256,
+   "length": 72,
+   "shot": "C04",
+   "name": "水滴"
+  },
+  {
+   "start": 2328,
+   "length": 72,
+   "shot": "C05",
+   "name": "桥下"
+  },
+  {
+   "start": 2400,
+   "length": 96,
+   "shot": "C06",
+   "name": "倒影异动"
+  },
+  {
+   "start": 2496,
+   "length": 96,
+   "shot": "C07",
+   "name": "楼影颠倒"
+  },
+  {
+   "start": 2592,
+   "length": 72,
+   "shot": "C08",
+   "name": "鹤展翅"
+  },
+  {
+   "start": 2664,
+   "length": 120,
+   "shot": "C09",
+   "name": "穿水"
+  },
+  {
+   "start": 2784,
+   "length": 96,
+   "shot": "C10",
+   "name": "沉入黑潮"
+  },
+  {
+   "start": 2880,
+   "length": 120,
+   "shot": "D01",
+   "name": "沉降的纸钱"
+  },
+  {
+   "start": 3000,
+   "length": 80,
+   "shot": "D02",
+   "name": "水下石阶"
+  },
+  {
+   "start": 3080,
+   "length": 80,
+   "shot": "D03",
+   "name": "城门"
+  },
+  {
+   "start": 3160,
+   "length": 60,
+   "shot": "D04",
+   "name": "门钉"
+  },
+  {
+   "start": 3220,
+   "length": 60,
+   "shot": "D05",
+   "name": "兽睛"
+  },
+  {
+   "start": 3280,
+   "length": 60,
+   "shot": "D06",
+   "name": "衔环"
+  },
+  {
+   "start": 3340,
+   "length": 60,
+   "shot": "D07",
+   "name": "锁链绷紧"
+  },
+  {
+   "start": 3400,
+   "length": 80,
+   "shot": "D08",
+   "name": "鼓动"
+  },
+  {
+   "start": 3480,
+   "length": 80,
+   "shot": "D09",
+   "name": "双扉"
+  },
+  {
+   "start": 3560,
+   "length": 80,
+   "shot": "D10",
+   "name": "风过门缝"
+  },
+  {
+   "start": 3640,
+   "length": 40,
+   "shot": "D11",
+   "name": "纸鹤破门"
+  },
+  {
+   "start": 3680,
+   "length": 80,
+   "shot": "D12",
+   "name": "俯冲"
+  },
+  {
+   "start": 3760,
+   "length": 80,
+   "shot": "D13",
+   "name": "岩隙见天"
+  },
+  {
+   "start": 3840,
+   "length": 180,
+   "shot": "E01",
+   "name": "酆都全貌"
+  },
+  {
+   "start": 4020,
+   "length": 90,
+   "shot": "E02",
+   "name": "飞檐下"
+  },
+  {
+   "start": 4110,
+   "length": 90,
+   "shot": "E03",
+   "name": "渡船"
+  },
+  {
+   "start": 4200,
+   "length": 120,
+   "shot": "E04",
+   "name": "冥河摆渡"
+  },
+  {
+   "start": 4320,
+   "length": 90,
+   "shot": "E05",
+   "name": "引魂灯"
+  },
+  {
+   "start": 4410,
+   "length": 90,
+   "shot": "E06",
+   "name": "奈何桥"
+  },
+  {
+   "start": 4500,
+   "length": 90,
+   "shot": "E07",
+   "name": "桥上行人"
+  },
+  {
+   "start": 4590,
+   "length": 90,
+   "shot": "E08",
+   "name": "檐铃"
+  },
+  {
+   "start": 4680,
+   "length": 120,
+   "shot": "E09",
+   "name": "十殿"
+  },
+  {
+   "start": 4800,
+   "length": 80,
+   "shot": "F01",
+   "name": "开道"
+  },
+  {
+   "start": 4880,
+   "length": 80,
+   "shot": "F02",
+   "name": "千幡"
+  },
+  {
+   "start": 4960,
+   "length": 80,
+   "shot": "F03",
+   "name": "窜巷"
+  },
+  {
+   "start": 5040,
+   "length": 60,
+   "shot": "F04",
+   "name": "重楼"
+  },
+  {
+   "start": 5100,
+   "length": 60,
+   "shot": "F05",
+   "name": "转廊"
+  },
+  {
+   "start": 5160,
+   "length": 80,
+   "shot": "F06",
+   "name": "掠脊"
+  },
+  {
+   "start": 5240,
+   "length": 60,
+   "shot": "F07",
+   "name": "飞钱"
+  },
+  {
+   "start": 5300,
+   "length": 60,
+   "shot": "F08",
+   "name": "地府列车"
+  },
+  {
+   "start": 5360,
+   "length": 40,
+   "shot": "F09",
+   "name": "回眸"
+  },
+  {
+   "start": 5400,
+   "length": 80,
+   "shot": "F10",
+   "name": "天子殿"
+  },
+  {
+   "start": 5480,
+   "length": 60,
+   "shot": "F11",
+   "name": "卷宗"
+  },
+  {
+   "start": 5540,
+   "length": 60,
+   "shot": "F12",
+   "name": "万卷齐发"
+  },
+  {
+   "start": 5600,
+   "length": 80,
+   "shot": "F13",
+   "name": "入镜"
+  },
+  {
+   "start": 5680,
+   "length": 80,
+   "shot": "F14",
+   "name": "止息"
+  },
+  {
+   "start": 5760,
+   "length": 160,
+   "shot": "G01",
+   "name": "孤台"
+  },
+  {
+   "start": 5920,
+   "length": 160,
+   "shot": "G02",
+   "name": "背影"
+  },
+  {
+   "start": 6080,
+   "length": 120,
+   "shot": "G03",
+   "name": "照见故乡"
+  },
+  {
+   "start": 6200,
+   "length": 120,
+   "shot": "G04",
+   "name": "朱砂鹤"
+  },
+  {
+   "start": 6320,
+   "length": 120,
+   "shot": "G05",
+   "name": "空碗"
+  },
+  {
+   "start": 6440,
+   "length": 160,
+   "shot": "G06",
+   "name": "米粒起浮"
+  },
+  {
+   "start": 6600,
+   "length": 120,
+   "shot": "G07",
+   "name": "裂土见光"
+  },
+  {
+   "start": 6720,
+   "length": 120,
+   "shot": "H01",
+   "name": "根系"
+  },
+  {
+   "start": 6840,
+   "length": 90,
+   "shot": "H02",
+   "name": "抽穗"
+  },
+  {
+   "start": 6930,
+   "length": 120,
+   "shot": "H03",
+   "name": "一片金海"
+  },
+  {
+   "start": 7050,
+   "length": 90,
+   "shot": "H04",
+   "name": "珠帘"
+  },
+  {
+   "start": 7140,
+   "length": 90,
+   "shot": "H05",
+   "name": "冠冕"
+  },
+  {
+   "start": 7230,
+   "length": 90,
+   "shot": "H06",
+   "name": "侧颜"
+  },
+  {
+   "start": 7320,
+   "length": 150,
+   "shot": "H07",
+   "name": "后土"
+  },
+  {
+   "start": 7470,
+   "length": 90,
+   "shot": "H08",
+   "name": "掌上"
+  },
+  {
+   "start": 7560,
+   "length": 120,
+   "shot": "H09",
+   "name": "风起"
+  },
+  {
+   "start": 7680,
+   "length": 120,
+   "shot": "I01",
+   "name": "袖间"
+  },
+  {
+   "start": 7800,
+   "length": 96,
+   "shot": "I02",
+   "name": "单鹤跃起"
+  },
+  {
+   "start": 7896,
+   "length": 72,
+   "shot": "I03",
+   "name": "鹤群"
+  },
+  {
+   "start": 7968,
+   "length": 96,
+   "shot": "I04",
+   "name": "越桥"
+  },
+  {
+   "start": 8064,
+   "length": 72,
+   "shot": "I05",
+   "name": "逆流"
+  },
+  {
+   "start": 8136,
+   "length": 72,
+   "shot": "I06",
+   "name": "出渊"
+  },
+  {
+   "start": 8208,
+   "length": 120,
+   "shot": "I07",
+   "name": "倒悬酆都"
+  },
+  {
+   "start": 8328,
+   "length": 72,
+   "shot": "I08",
+   "name": "高楼之间"
+  },
+  {
+   "start": 8400,
+   "length": 96,
+   "shot": "I09",
+   "name": "一江两城"
+  },
+  {
+   "start": 8496,
+   "length": 72,
+   "shot": "I10",
+   "name": "城上神像"
+  },
+  {
+   "start": 8568,
+   "length": 72,
+   "shot": "I11",
+   "name": "雷鼓"
+  },
+  {
+   "start": 8640,
+   "length": 80,
+   "shot": "J01",
+   "name": "列车入关"
+  },
+  {
+   "start": 8720,
+   "length": 60,
+   "shot": "J02",
+   "name": "擦身"
+  },
+  {
+   "start": 8780,
+   "length": 60,
+   "shot": "J03",
+   "name": "车窗映城"
+  },
+  {
+   "start": 8840,
+   "length": 60,
+   "shot": "J04",
+   "name": "穿索"
+  },
+  {
+   "start": 8900,
+   "length": 60,
+   "shot": "J05",
+   "name": "城门翻转"
+  },
+  {
+   "start": 8960,
+   "length": 40,
+   "shot": "J06",
+   "name": "叩钟"
+  },
+  {
+   "start": 9000,
+   "length": 40,
+   "shot": "J07",
+   "name": "檐铃答声"
+  },
+  {
+   "start": 9040,
+   "length": 80,
+   "shot": "J08",
+   "name": "万灯起水"
+  },
+  {
+   "start": 9120,
+   "length": 60,
+   "shot": "J09",
+   "name": "云海掠顶"
+  },
+  {
+   "start": 9180,
+   "length": 60,
+   "shot": "J10",
+   "name": "落锁"
+  },
+  {
+   "start": 9240,
+   "length": 60,
+   "shot": "J11",
+   "name": "纸鹤引灯"
+  },
+  {
+   "start": 9300,
+   "length": 60,
+   "shot": "J12",
+   "name": "灯起成龙"
+  },
+  {
+   "start": 9360,
+   "length": 80,
+   "shot": "J13",
+   "name": "点睛"
+  },
+  {
+   "start": 9440,
+   "length": 80,
+   "shot": "J14",
+   "name": "龙过两城"
+  },
+  {
+   "start": 9520,
+   "length": 80,
+   "shot": "J15",
+   "name": "衔日"
+  },
+  {
+   "start": 9600,
+   "length": 150,
+   "shot": "K01",
+   "name": "一江金浪"
+  },
+  {
+   "start": 9750,
+   "length": 90,
+   "shot": "K02",
+   "name": "穿灯"
+  },
+  {
+   "start": 9840,
+   "length": 120,
+   "shot": "K03",
+   "name": "后土临江"
+  },
+  {
+   "start": 9960,
+   "length": 90,
+   "shot": "K04",
+   "name": "万户同燃"
+  },
+  {
+   "start": 10050,
+   "length": 120,
+   "shot": "K05",
+   "name": "归鹤"
+  },
+  {
+   "start": 10170,
+   "length": 90,
+   "shot": "K06",
+   "name": "飞过列车"
+  },
+  {
+   "start": 10260,
+   "length": 120,
+   "shot": "K07",
+   "name": "风止"
+  },
+  {
+   "start": 10380,
+   "length": 90,
+   "shot": "K08",
+   "name": "河上余灯"
+  },
+  {
+   "start": 10470,
+   "length": 90,
+   "shot": "K09",
+   "name": "天将明"
+  },
+  {
+   "start": 10560,
+   "length": 120,
+   "shot": "L01",
+   "name": "破晓"
+  },
+  {
+   "start": 10680,
+   "length": 120,
+   "shot": "L02",
+   "name": "窗前"
+  },
+  {
+   "start": 10800,
+   "length": 120,
+   "shot": "L03",
+   "name": "落下"
+  },
+  {
+   "start": 10920,
+   "length": 160,
+   "shot": "L04",
+   "name": "两只碗"
+  },
+  {
+   "start": 11080,
+   "length": 120,
+   "shot": "L05",
+   "name": "旧照片"
+  },
+  {
+   "start": 11200,
+   "length": 80,
+   "shot": "L06",
+   "name": "余温"
+  },
+  {
+   "start": 11280,
+   "length": 180,
+   "shot": "L07",
+   "name": "中元·一灯归"
+  },
+  {
+   "start": 11460,
+   "length": 60,
+   "shot": "L08",
+   "name": "尾音"
+  }
+ ],
+ "reels": [
+  "00_a4",
+  "01_b5",
+  "02_c3",
+  "03_d1",
+  "04_e3",
+  "05_f4",
+  "06_g3",
+  "07_h3",
+  "08_i5",
+  "09_j4",
+  "10_k3",
+  "11_l3"
+ ],
+ "chapters": [
+  "秋尝",
+  "山城",
+  "灯河",
+  "开关",
+  "酆都",
+  "百夜行",
+  "望乡",
+  "后土",
+  "鹤归",
+  "两界潮",
+  "万家",
+  "留一双筷"
+ ],
+ "bpm": [
+  72,
+  96,
+  120,
+  144,
+  96,
+  144,
+  72,
+  96,
+  120,
+  144,
+  96,
+  72
+ ],
+ "fps": 24
+}

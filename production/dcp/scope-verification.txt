@@ -1,0 +1,28 @@
+DCP verification report
+
+DCP
+  * YiDengGui_SHR-1_S_ZXX-XX_CN_51_4K_20261220_SMPTE_OV
+  * CPL ID: 9b3acbf4-ecbe-4275-8767-b64d8c1b74bf
+  * Reel: 1
+    * Main picture
+      * UUID: f1124052-daec-48f3-aad7-dd5828504a32
+      * Intrinsic duration: 11520
+      * Entry point: 0
+      * Duration: 11520
+      * Frame rate: 24
+      * Screen aspect ratio: 4096x1716
+    * Main sound
+      * UUID: 579bee8d-371f-4be6-a8c7-a6fda2432c1c
+      * Intrinsic duration: 11520
+      * Entry point: 0
+      * Duration: 11520
+  * All the assets are unencrypted.
+  * Valid <ContentKind> short.
+  * Valid release territory CN.
+  * CPL has valid <ContentVersion> 1
+  * Valid CPL annotation text YiDengGui_SHR-1_S_ZXX-XX_CN_51_4K_20261220_SMPTE_OV
+  * The hash of the CPL in the PKL matches the CPL file.
+  * The PKL and CPL annotation texts match.
+  * <MainPictureActiveaArea> 4096x1714 is valid
+  * The picture asset j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf has the expected hashes in the CPL and PKL.
+  * Each frame of the picture asset j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf has a bit rate safely under the limit of 250Mbit/s.

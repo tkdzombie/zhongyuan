@@ -1,0 +1,9 @@
+#!/bin/zsh
+set -eu
+cd "$(dirname "$0")/../.."
+tag="$(printf "%02d" $1)_$2"
+mkdir -p cache/pinned
+target="cache/pinned/$tag"
+mkdir "$target"
+cp src/render/*.{h,mm,metal} "$target/"
+cp src/timeline.py "$target/"

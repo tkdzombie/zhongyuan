@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>中元 · 一灯归　放映册</title>
+<meta name="theme-color" content="#07151f">
+<style>@@programme.css@@</style>
+</head>
+<body>
+<svg class="vectors" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="crane" viewBox="0 0 70 50"><path d="M1 19 14 8 27 33 16 19Z" fill="#d7ac72"/><path d="m1 19 13-11 2 11Z" fill="#ffe6b1"/><path d="m14 8 10 18 5 12 5-4Z" fill="#fff5d8"/><path d="m24 28 20-26-1 32 26-17-22 22-20 3Z" fill="#fcdeb0"/><path d="M26 37 44 2l-5 29 4 3Z" fill="#fff4db"/><path d="m27 42 16-8 26-17-29 24Z" fill="#f5be79"/><path d="m27 42 16-8-4-3-13 6Z" fill="#bb8b5d"/><ellipse cx="35" cy="24" rx="3.1" ry="2.1" transform="rotate(25 35 24)" fill="#d2432e"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M5.4 4.9c0-1.3 1.23-2.06 2.36-1.46L20 10.64c1.08.65 1.08 2.07 0 2.72L7.76 20.57c-1.13.63-2.36-.16-2.36-1.46Z" fill="currentColor"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="1.6" fill="none"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M5.7 4h4.5v16H5.7ZM14 4h4.5v16H14Z" fill="currentColor"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5" fill="none" stroke="currentColor" stroke-width="1.45"/></symbol>
+  <symbol id="divide" viewBox="0 0 30 24"><path d="m10 7-5 5 5 5m10-10 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+</svg>
+<main>
+  <section id="home" class="mast">
+    <img id="cover" alt="山城江面上，点着朱砂的纸鹤坐在红莲灯中。">
+    <div class="wash"></div>
+    <header class="bound"><a class="brand" href="#home" aria-label="放映册首页"><svg class="origami"><use href="#crane"/></svg><span>中元节影志</span></a>
+      <nav><a href="#chapters">选章</a><a href="#process">镜头拆解</a><a href="#music">听原声</a></nav>
+    </header>
+    <div class="invitation bound">
+      <div class="paper">
+        <h1><img id="foil" alt="中元 · 一燈歸"></h1>
+        <p>婆婆，今年的新米给妳盛好了。</p>
+        <div class="watch"><button id="feature" class="ticket"><svg><use href="#play"/></svg>播放正片<span>08:00</span></button><button id="trailer" class="quiet"><svg><use href="#play"/></svg>一分钟预告</button></div>
+      </div>
+    </div>
+    <a class="turn" href="#chapters" aria-label="翻到十二章"><svg><use href="#next"/></svg></a>
+  </section>
+  <section class="bound block" id="chapters">
+    <div class="intro">
+      <h2>一夜十二章</h2>
+      <div class="steps">
+        <button class="file" id="album">剧照与海报</button>
+        <button class="icon" id="earlier" aria-label="上一章"><svg class="back"><use href="#next"/></svg></button>
+        <button class="icon" id="later" aria-label="下一章"><svg><use href="#next"/></svg></button>
+      </div>
+    </div>
+    <div class="folds" id="folds" aria-label="十二章剧照，选择章节"></div>
+    <div class="folio">
+      <div class="caption" aria-live="polite"><span id="number"></span><h3 id="part"></h3><span id="start"></span></div>
+      <p id="summary"></p>
+      <button id="from" class="listen"><svg><use href="#play"/></svg>从这里播放</button>
+    </div>
+    <details class="cutlist" id="cutlist"><summary><span id="count"></span><svg><use href="#next"/></svg></summary><div id="cuts"></div></details>
+  </section>
+  <section class="bound block" id="process">
+    <div class="intro"><h2>镜头拆解</h2><div class="extras"><a class="file" id="lotus" href="三维道具/一灯归%20·%20灯河.html" target="_blank" rel="noopener">转动莲灯</a><button class="listen" id="making"><svg><use href="#play"/></svg>动态分解</button></div></div>
+    <div class="bench" id="bench">
+      <img id="color" alt="完成画面"><img id="model" alt="三维模型">
+      <div class="stem" aria-hidden="true"><span><svg><use href="#divide"/></svg></span></div>
+      <span id="layerName">线框</span><span class="complete">成片</span>
+      <input type="range" id="edge" min="0" max="1000" value="490" aria-label="拖动对比模型与成片">
+    </div>
+    <div class="bench-tools">
+      <div><button id="wire" aria-pressed="true">线框</button><button id="clay" aria-pressed="false">素模</button></div>
+      <div class="reftitle"><span id="shot"></span><h3 id="what"></h3></div>
+      <button id="sync" class="listen"><svg><use href="#play"/></svg><span id="tc"></span></button>
+    </div>
+    <p id="note"></p>
+    <div id="reference" aria-label="挑选要对比的镜头"></div>
+  </section>
+  <section class="bound block" id="music">
+    <div class="intro"><h2>原声</h2><a class="file" id="wav" download>保存 WAV</a></div>
+    <div id="orchestra">
+      <div id="versions"></div>
+      <div class="record">
+        <button class="audition" id="listen" aria-label="播放音频"><svg><use id="state" href="#play"/></svg></button>
+        <div class="wave"><canvas id="graph" height="160" width="2240" aria-hidden="true"></canvas><input id="scrub" type="range" aria-label="音频进度" min="0" max="480" value="0" step=".1"></div>
+        <span id="at">00:00</span>
+      </div>
+      <audio preload="none" id="audio"></audio>
+      <p id="hearing"></p>
+      <div id="cuebar">
+        <div id="cueCaption"><span id="cueStamp"></span><span id="cueLabel"></span></div>
+        <div class="cueButtons">
+          <button class="icon" id="prevCue" aria-label="上一个声音标记"><svg class="back"><use href="#next"/></svg></button>
+          <button class="icon" id="nextCue" aria-label="下一个声音标记"><svg><use href="#next"/></svg></button>
+          <button class="listen" id="viewCue"><svg><use href="#play"/></svg>看这一拍</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bound block" id="encore" hidden>
+    <div class="intro"><h2>特别放映</h2><button id="keyprint" class="file">无字海报</button></div>
+    <div class="diptych">
+      <div>
+        <button class="posterBtn" id="landFilm" aria-label="循环放映两界同天，共二十秒"><img id="landArt" alt="灯龙盘旋江上，后土手托莲灯，酆都与山城上下相接。"><span><svg><use href="#play"/></svg></span></button>
+        <div class="reprise"><button id="loopButton">两界同天<span>循环　00:20</span></button><a id="saveWide" class="file" download>保存 4K</a></div>
+      </div>
+      <div>
+        <button class="posterBtn" id="tallFilm" aria-label="放映竖屏短片七月半，共十五秒"><img id="tallArt" alt="一灯归竖屏海报"><span><svg><use href="#play"/></svg></span></button>
+        <div class="reprise"><button id="tallButton">七月半<span>竖屏　00:15</span></button><a id="saveTall" class="file" download>保存 4K</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="bound">
+  <div class="credit"><svg class="origami"><use href="#crane"/></svg><span>七月半，回家吃饭。</span></div>
+  <div id="prints"></div>
+</footer>
+<dialog id="gallery" aria-label="剧照与海报">
+  <div id="galleryPage">
+    <div class="gTop"><span id="gCounter"></span><h3 id="gTitle"></h3><button class="icon" id="gClose" aria-label="关闭剧照"><svg><use href="#cross"/></svg></button></div>
+    <div class="gFrame"><img id="gPhoto" alt="剧照"></div>
+    <div class="gTools">
+      <a class="file" id="gSave" download>保存 8K 原图</a>
+      <div class="steps">
+        <button class="icon" id="gLeft" aria-label="上一张"><svg class="back"><use href="#next"/></svg></button>
+        <button class="icon" id="gRight" aria-label="下一张"><svg><use href="#next"/></svg></button>
+      </div>
+      <button class="listen" id="gOpen"><svg><use href="#play"/></svg><span id="gTime"></span></button>
+    </div>
+    <div id="gStrip"></div>
+  </div>
+</dialog>
+<dialog id="room" aria-label="放映"><div class="house">
+  <div id="projection"><strong id="filmName"></strong><select aria-label="章节" id="toc"></select><select aria-label="版本" id="quality"><option value="0">4K</option><option value="1">高清</option></select>
+    <button class="icon" id="leave" aria-label="关闭放映"><svg><use href="#cross"/></svg></button>
+  </div>
+  <div id="screen"><video controls playsinline preload="none"></video></div>
+  <p id="error" role="alert" hidden>当前浏览器无法播放这个版本。<a id="external">打开视频文件</a></p>
+</div></dialog>
+<noscript>请直接在同一文件夹打开《中元·一灯归》视频。</noscript>
+<script id="bundle" type="application/json">@@reels@@</script>
+<script>@@programme.js@@</script>
+</body></html>

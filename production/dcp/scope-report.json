@@ -1,0 +1,47 @@
+{
+  "title": "YiDengGui_SHR-1_S_ZXX-XX_CN_51_4K_20261220_SMPTE_OV",
+  "frames": 11520,
+  "size": [
+    4096,
+    1716
+  ],
+  "format": "SMPTE 4K Scope XYZ 12 bit",
+  "fps": 24,
+  "audio": "5.1 PCM 24 bit 48 kHz",
+  "reference_audio_sha256": "724088b1c1ca34933568f4a5dcb33864e87f6b13dfa21bb85195ff44a9703fa3",
+  "audio_samples": 23040000,
+  "payload_mean_mbps": 215.3203,
+  "payload_max_mbps": 226.003,
+  "files": [
+    {
+      "name": "ASSETMAP.xml",
+      "bytes": 1820,
+      "sha256": "1caac1b7952d5897b43b69674d4ef349797d6cada1a631c153b856330c9ac031"
+    },
+    {
+      "name": "VOLINDEX.xml",
+      "bytes": 141,
+      "sha256": "f4ea6ff90be03e180ecb1e06fd4472abcf04c02d46ae7f2bd1b73635e10f88e2"
+    },
+    {
+      "name": "cpl_9b3acbf4-ecbe-4275-8767-b64d8c1b74bf.xml",
+      "bytes": 16235,
+      "sha256": "23b6e9513146aa9ef57f36c3e8ae36b21bad618f04f738cb7883a496b58a8f15"
+    },
+    {
+      "name": "j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf",
+      "bytes": 12919594415,
+      "sha256": "9b923d99529f4153a0eb17b09e0e5896516f7dbbca2c2dda453a749b597b2845"
+    },
+    {
+      "name": "pcm_579bee8d-371f-4be6-a8c7-a6fda2432c1c.mxf",
+      "bytes": 414967246,
+      "sha256": "c87904797d9d77d28cbc41d724ccf533fc682741ac57c43421746a87d051dd7d"
+    },
+    {
+      "name": "pkl_92e82aaf-9e05-4182-b6ef-67031f7cb0ef.xml",
+      "bytes": 8943,
+      "sha256": "643236b3f8e1af3fa21450406544f1009453557cc1c669b7c052581c193fa398"
+    }
+  ]
+}

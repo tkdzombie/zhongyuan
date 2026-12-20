@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+cache/
+test/
+log/
+bin/
+film/
+__pycache__/
+*.o
+*.pyc
+delivery/
+
+src/studio
+assets/
+*.partial

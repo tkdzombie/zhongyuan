@@ -1,0 +1,9 @@
+#!/bin/zsh
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+name="$1";start=$((960*$2));n=${3:-16};width=${4:-1440};height=${5:-604}
+src/studio sync
+src/studio go "src/render/compile.sh && caffeinate -i src/render/preview.sh $name $start 960 $n $width $height >log/view_$name.txt 2>&1" || { src/studio go "tail -12 log/view_$name.txt";exit 1; }
+src/studio go "tail -3 log/view_$name.txt"
+src/studio get "test/$name.mp4" "test/$name.mp4"
+.venv/bin/python src/qa/screen.py "test/$name.mp4" "$start" |tee "log/view_${name}_qc.txt"

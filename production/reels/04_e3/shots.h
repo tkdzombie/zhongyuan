@@ -1,0 +1,11 @@
+#pragma once
+#include "chapter_d.h"
+#include "chapter_e.h"
+void stage(Show&s,float second){
+    auto c=film::clock(s,second);
+    switch(c.act){
+        case 3:film::descent::sequence(s,c.take);break;
+        case 4:film::wandering::sequence(s,c.take);break;
+        default:break;
+    }
+}

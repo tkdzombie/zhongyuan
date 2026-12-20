@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07151f">
+<title>朱砂鹤与莲灯 · 一灯归</title>
+<style>@@view.css@@</style>
+</head>
+<body>
+<main id="room">
+ <canvas id="water" tabindex="0" aria-label="朱砂鹤与莲灯三维模型，拖动或按方向键环视，滚动或按加减号缩放"></canvas>
+ <div class="haze"></div>
+ <div id="notice" role="status">正把河灯放入水中</div>
+ <header>
+  <div class="title">
+    <small>中元 · 一燈歸　<i></i>　道具</small>
+    <h1>朱砂鶴與蓮燈</h1>
+  </div>
+  <nav aria-label="外观">
+    <button id="night" aria-pressed="true">灯河</button><button id="clay" aria-pressed="false">素模</button><button id="wire" aria-pressed="false">线框</button>
+  </nav>
+ </header>
+ <footer>
+  <div class="bar">
+   <div class="modes" aria-label="镜头">
+    <button id="home" aria-pressed="true">全貌</button>
+    <button id="crane" aria-pressed="false">鹤翼</button>
+    <button id="wick" aria-pressed="false">莲心</button>
+   </div>
+   <p id="tip">拖动环视　滚轮缩放</p>
+   <div class="commands">
+    <button id="candle" title="切换烛火" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M11 2c4 6-3 7-1 11 2-1 4-2 5-5 3 2 5 5 4 9a7.5 7.5 0 0 1-14-1C4 11 9 10 11 2Z"/></svg><span>熄灯</span></button>
+    <button id="orbit" title="自动环绕" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M16 18c4-1 6-3 6-6 0-4-4-6-10-6S2 8 2 12c0 3 3 5 9 6m-3-4 4 4-4 3"/><circle cx="12" cy="12" r="2"/></svg><span>环绕</span></button>
+    <button id="freeze" title="暂停水波与烛火" aria-pressed="false"><svg viewBox="0 0 24 24"><path id="run" d="M8 5v14M16 5v14"/></svg><span>暂停</span></button>
+   </div>
+  </div>
+  <div class="info">
+   <span id="note">第三章　灯河　·　C01　01′21″19</span>
+   <span>27 片花瓣　<i></i>　324 颗金珠　<i></i>　243,925 个三角面</span>
+  </div>
+ </footer>
+</main>
+<script type="application/octet-stream" id="mesh">@@glb@@</script>
+<script type="application/octet-stream" id="occlusion">@@shade@@</script>
+<script type="application/octet-stream" id="world">@@panorama@@</script>
+<script type="application/json" id="shader">@@program@@</script>
+<script>@@view.js@@</script>
+</body>
+</html>

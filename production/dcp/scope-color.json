@@ -1,0 +1,14 @@
+{
+  "frames": 11520,
+  "method": "160 x 67 RGB, 36 samples per cell, scale 0 to 255",
+  "average": 0.482336,
+  "at_max": 9986,
+  "maximum": 1.037407,
+  "p99": 0.865454,
+  "channel_bias": [
+    -0.36505,
+    -0.28322,
+    -0.2602
+  ],
+  "suspect": []
+}

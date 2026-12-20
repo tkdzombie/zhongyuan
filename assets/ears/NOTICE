@@ -1,0 +1,14 @@
+SADIE Database
+Copyright 2018 The University of York
+
+The SADIE Project data used here were created by Cal Armstrong,
+Lewis Thresh and Gavin Kearney at The Audio Lab, University of York, UK.
+
+Project: https://www.york.ac.uk/sadie-project/database.html
+Reference: https://doi.org/10.3390/app8112029
+File: https://sofacoustics.org/data/database/sadie/D1_48K_24bit_256tap_FIR_SOFA.sofa
+SHA256: e6c72a84dd947b5ef75438ab96a9c2a32ed10f033472b9c4c11a49aff00a8a31
+License: Apache-2.0 (see LICENSE).
+The SOFA data file is unchanged. The playback filters for this film are
+derived at mix time by selection, time alignment and spherical interpolation.
+No measurement or endorsement of the film by the University is implied.
