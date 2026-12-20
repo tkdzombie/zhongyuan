@@ -1,0 +1,1275 @@
+{
+  "repo": "tkdzombie/zhongyuan",
+  "release": 489692242,
+  "tag": "v1.0.0",
+  "files": [
+    {
+      "path": "film/中元·一灯归-一分钟预告-分享版.mp4",
+      "group": "promo",
+      "bytes": 88172284,
+      "sha256": "b204d9209e8acf5d0514cf010fb695f8ce0f686dfe2563d7d8665b23c20194d2",
+      "parts": [
+        [
+          "Trailer-HD.mp4",
+          88172284,
+          "b204d9209e8acf5d0514cf010fb695f8ce0f686dfe2563d7d8665b23c20194d2"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-高清.mp4",
+      "group": "hd",
+      "bytes": 885090887,
+      "sha256": "b8b676df8dc7b5478c951f29b0a7a8dc475f34d26310e1c5c0c82498b75077a1",
+      "parts": [
+        [
+          "Film-HD.mp4",
+          885090887,
+          "b8b676df8dc7b5478c951f29b0a7a8dc475f34d26310e1c5c0c82498b75077a1"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-4K.mp4",
+      "group": "film",
+      "bytes": 2885266990,
+      "sha256": "df82e5b6133e6280268d74c52f5a2c564d5f487202a3181acc30a2313a322edb",
+      "parts": [
+        [
+          "Film-4K.mp4.001",
+          536870912,
+          "07c3624bc5d1ca58d2be0c069c34ed7984e9825cc7c7312648bea329319059ed"
+        ],
+        [
+          "Film-4K.mp4.002",
+          536870912,
+          "531928efb5e918f7c31e2bcaa1bb3b584893f640955aceb113a62dc28cc1d029"
+        ],
+        [
+          "Film-4K.mp4.003",
+          536870912,
+          "e9b00f9be4c7c146777b97672812162f280670238bb69188917289e8b4671360"
+        ],
+        [
+          "Film-4K.mp4.004",
+          536870912,
+          "e3462d6e3a00aa9271c412dae1fe7210819b48655dc119416c48f94da254cafb"
+        ],
+        [
+          "Film-4K.mp4.005",
+          536870912,
+          "be9d82ebeec41358506552c8dc2eeef22f67cb4e1e6ac740c75195e803c908e8"
+        ],
+        [
+          "Film-4K.mp4.006",
+          200912430,
+          "02c45f8e0e09b2a45496eb40b91c8ba703c3d4df8e19687f1420b9f09643e736"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-一分钟预告-4K.mp4",
+      "group": "promo",
+      "bytes": 439112691,
+      "sha256": "953d750c2f7b7a4b3bc45793adc5a81a4cfc816dd84860095348fe983cf8e7e9",
+      "parts": [
+        [
+          "Trailer-4K.mp4",
+          439112691,
+          "953d750c2f7b7a4b3bc45793adc5a81a4cfc816dd84860095348fe983cf8e7e9"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-耳机版-4K.mov",
+      "group": "ears",
+      "bytes": 2955748108,
+      "sha256": "370215ccce4cef1ba8bb715921edd9cafa135dd13f957610b1b69e9a0b0583eb",
+      "parts": [
+        [
+          "Film-Binaural.mov.001",
+          536870912,
+          "4fa111c7a0cccbc35cd1d2ab79f7b0661252ed7729634457a912cbee821cbb33"
+        ],
+        [
+          "Film-Binaural.mov.002",
+          536870912,
+          "68c907a31de5d23ed6c49aff81e402fdd38d819483cea321263e760270587f58"
+        ],
+        [
+          "Film-Binaural.mov.003",
+          536870912,
+          "e1c05362159f1d476dd5fbb240442188acdd7cf2b84ad4fa9c189888d3727ffb"
+        ],
+        [
+          "Film-Binaural.mov.004",
+          536870912,
+          "fad9e11e284962dd989f9f4f3e3f2356869c790ad6030d1d6d53c5e5b37f39c1"
+        ],
+        [
+          "Film-Binaural.mov.005",
+          536870912,
+          "3a414970e1590b236a3af95ac8ba3f72768a46501df8e07df4971ae03560254c"
+        ],
+        [
+          "Film-Binaural.mov.006",
+          271393548,
+          "9fd0b91508d4cf637e93e7e5c50ba6af3a4bca76b7e6cc7c051daf7d0611b695"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-两界同天-4K.mov",
+      "group": "promo",
+      "bytes": 443171310,
+      "sha256": "34cc84e8386ae97fe68c7e305c024c913f1d54895179150bf2ff0ca3b18719f8",
+      "parts": [
+        [
+          "Confluence-4K.mov",
+          443171310,
+          "34cc84e8386ae97fe68c7e305c024c913f1d54895179150bf2ff0ca3b18719f8"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-两界同天-高清.mp4",
+      "group": "promo",
+      "bytes": 93929068,
+      "sha256": "e4c4255a715031049327a616ce5c8126e4aa215264bd58b7b482bac9c4d5c839",
+      "parts": [
+        [
+          "Confluence-HD.mp4",
+          93929068,
+          "e4c4255a715031049327a616ce5c8126e4aa215264bd58b7b482bac9c4d5c839"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-三维镜头分解.mp4",
+      "group": "promo",
+      "bytes": 185646001,
+      "sha256": "392b740c9a2539611435e8d9d267b7ba37b55323bb871f41995ba5a7e327c4a0",
+      "parts": [
+        [
+          "Making-of.mp4",
+          185646001,
+          "392b740c9a2539611435e8d9d267b7ba37b55323bb871f41995ba5a7e327c4a0"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-动态海报-4K.mp4",
+      "group": "promo",
+      "bytes": 366552295,
+      "sha256": "806299a0a486db0558ccf37b79e8b43a5e1e7edbfe05cbdaa188f2e40e054236",
+      "parts": [
+        [
+          "Vertical-4K.mp4",
+          366552295,
+          "806299a0a486db0558ccf37b79e8b43a5e1e7edbfe05cbdaa188f2e40e054236"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-动态海报-手机.mp4",
+      "group": "promo",
+      "bytes": 56205952,
+      "sha256": "2c0f02f316da45e430a1d85c541e56b208376b5b79c2c5dd492d1f214078bf2c",
+      "parts": [
+        [
+          "Vertical-HD.mp4",
+          56205952,
+          "2c0f02f316da45e430a1d85c541e56b208376b5b79c2c5dd492d1f214078bf2c"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/一灯归-源工程.zip",
+      "group": "source",
+      "bytes": 1364100599,
+      "sha256": "b38910fae1cc0760db79526e3d4296afc7e596a05a027f95013ded4cb87c83d9",
+      "parts": [
+        [
+          "Yideng-Source.zip",
+          1364100599,
+          "b38910fae1cc0760db79526e3d4296afc7e596a05a027f95013ded4cb87c83d9"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/一灯归-三维片场.zip",
+      "group": "studio",
+      "bytes": 462438683,
+      "sha256": "6a9ac6d40fcef46f662dc3b922505a10d5fa0cda72d96a25ffdf27d708d5c45f",
+      "parts": [
+        [
+          "Yideng-Studio.zip",
+          462438683,
+          "6a9ac6d40fcef46f662dc3b922505a10d5fa0cda72d96a25ffdf27d708d5c45f"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/三维片场-后土临江-重拍示例.mov",
+      "group": "studio",
+      "bytes": 19333932,
+      "sha256": "8e97a4420c456c28c463307197fa0bf9f3e77d02b044090ddc312c1fc2090759",
+      "parts": [
+        [
+          "Reshoot.mov",
+          19333932,
+          "8e97a4420c456c28c463307197fa0bf9f3e77d02b044090ddc312c1fc2090759"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-横版海报-8K.png",
+      "group": "gallery",
+      "bytes": 152298123,
+      "sha256": "0c19092fb6516cafd501792ef5e86e6a8ef05fee9fbe3939e1e3a09d2360dcfa",
+      "parts": [
+        [
+          "Poster-Landscape.png",
+          152298123,
+          "0c19092fb6516cafd501792ef5e86e6a8ef05fee9fbe3939e1e3a09d2360dcfa"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-竖版海报-8K.png",
+      "group": "gallery",
+      "bytes": 164967718,
+      "sha256": "9479f431b62b1434832eca163502bc1980e03f23dc9f5133c079c809347e5357",
+      "parts": [
+        [
+          "Poster-Portrait.png",
+          164967718,
+          "9479f431b62b1434832eca163502bc1980e03f23dc9f5133c079c809347e5357"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/01-秋尝-8K.png",
+      "group": "gallery",
+      "bytes": 111779528,
+      "sha256": "8f0766db5e1591b653f5a35cc4d30b840de62963e979fdb2a03353d2be6f77b8",
+      "parts": [
+        [
+          "Still-01-8K.png",
+          111779528,
+          "8f0766db5e1591b653f5a35cc4d30b840de62963e979fdb2a03353d2be6f77b8"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/02-穿桥-8K.png",
+      "group": "gallery",
+      "bytes": 111488168,
+      "sha256": "102f9a684d0c692c23247712ec9786d418c5aff5065df39a1b9028ba0268901a",
+      "parts": [
+        [
+          "Still-02-8K.png",
+          111488168,
+          "102f9a684d0c692c23247712ec9786d418c5aff5065df39a1b9028ba0268901a"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/03-朱砂鹤-8K.png",
+      "group": "gallery",
+      "bytes": 112863025,
+      "sha256": "58a296d145b8a519860a15b859ca7c7f79240604731312aea3f92e7ad21f0410",
+      "parts": [
+        [
+          "Still-03-8K.png",
+          112863025,
+          "58a296d145b8a519860a15b859ca7c7f79240604731312aea3f92e7ad21f0410"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/04-一滴水-8K.png",
+      "group": "gallery",
+      "bytes": 114092814,
+      "sha256": "7a45a578354a82d4b997174f5b104254e91b3cbacbdb03be049c6bd99387ac83",
+      "parts": [
+        [
+          "Still-04-8K.png",
+          114092814,
+          "7a45a578354a82d4b997174f5b104254e91b3cbacbdb03be049c6bd99387ac83"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/05-倒影-8K.png",
+      "group": "gallery",
+      "bytes": 119437388,
+      "sha256": "ff42af0a40ea594fdd9b9e29814c8209d4f1f5b4c253cafbe4e349e72fda8701",
+      "parts": [
+        [
+          "Still-05-8K.png",
+          119437388,
+          "ff42af0a40ea594fdd9b9e29814c8209d4f1f5b4c253cafbe4e349e72fda8701"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/06-鬼门关-8K.png",
+      "group": "gallery",
+      "bytes": 119106487,
+      "sha256": "ab993a3978a3e63df327a4be0209009b2946cec2cf64b012634393a63221f5c3",
+      "parts": [
+        [
+          "Still-06-8K.png",
+          119106487,
+          "ab993a3978a3e63df327a4be0209009b2946cec2cf64b012634393a63221f5c3"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/07-衔环兽-8K.png",
+      "group": "gallery",
+      "bytes": 114914832,
+      "sha256": "f77df868d57a2d1eb368bb89caf011511932bb41306a0dc926d8ccec1d3ee6b6",
+      "parts": [
+        [
+          "Still-07-8K.png",
+          114914832,
+          "f77df868d57a2d1eb368bb89caf011511932bb41306a0dc926d8ccec1d3ee6b6"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/08-酆都-8K.png",
+      "group": "gallery",
+      "bytes": 118329052,
+      "sha256": "e528d99f1b4727fb747baef7ffc73ffe2e7988c0e0c957bcc30665367d8fb678",
+      "parts": [
+        [
+          "Still-08-8K.png",
+          118329052,
+          "e528d99f1b4727fb747baef7ffc73ffe2e7988c0e0c957bcc30665367d8fb678"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/09-奈何桥-8K.png",
+      "group": "gallery",
+      "bytes": 121256934,
+      "sha256": "9ed8b0824d70dece60ab044fd8be5b4337e119eae10a2f3f9ca2c743bd031618",
+      "parts": [
+        [
+          "Still-09-8K.png",
+          121256934,
+          "9ed8b0824d70dece60ab044fd8be5b4337e119eae10a2f3f9ca2c743bd031618"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/10-开道-8K.png",
+      "group": "gallery",
+      "bytes": 116171981,
+      "sha256": "ab31a589b31a0a5562d68660271288565576ae4341f7e798cd366516f5bdc6a0",
+      "parts": [
+        [
+          "Still-10-8K.png",
+          116171981,
+          "ab31a589b31a0a5562d68660271288565576ae4341f7e798cd366516f5bdc6a0"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/11-回眸-8K.png",
+      "group": "gallery",
+      "bytes": 109981551,
+      "sha256": "2fd495693bf5ab7fa215c6c5996c47262827eb61c5e91c75fa91a2bedced912a",
+      "parts": [
+        [
+          "Still-11-8K.png",
+          109981551,
+          "2fd495693bf5ab7fa215c6c5996c47262827eb61c5e91c75fa91a2bedced912a"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/12-望乡-8K.png",
+      "group": "gallery",
+      "bytes": 115535240,
+      "sha256": "ae85e056eb43b2c773b58af31be89c6673bec3aeb13b451a80d62df3a0b43385",
+      "parts": [
+        [
+          "Still-12-8K.png",
+          115535240,
+          "ae85e056eb43b2c773b58af31be89c6673bec3aeb13b451a80d62df3a0b43385"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/13-来信-8K.png",
+      "group": "gallery",
+      "bytes": 113075537,
+      "sha256": "497c9fa0bf29781509f286d9d5df6309056c4f1e731e1af8fa015c3e0594ad99",
+      "parts": [
+        [
+          "Still-13-8K.png",
+          113075537,
+          "497c9fa0bf29781509f286d9d5df6309056c4f1e731e1af8fa015c3e0594ad99"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/14-稻海-8K.png",
+      "group": "gallery",
+      "bytes": 119322133,
+      "sha256": "463f28125ffd14b42d93e4888c29b3616409ece8ee1a2d9c6072204fe958fa53",
+      "parts": [
+        [
+          "Still-14-8K.png",
+          119322133,
+          "463f28125ffd14b42d93e4888c29b3616409ece8ee1a2d9c6072204fe958fa53"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/15-双凤-8K.png",
+      "group": "gallery",
+      "bytes": 119036779,
+      "sha256": "cb9edd9fefaaa6d031f4d7da758ed811d26d39b31ed88e8c7aa8676c5606e286",
+      "parts": [
+        [
+          "Still-15-8K.png",
+          119036779,
+          "cb9edd9fefaaa6d031f4d7da758ed811d26d39b31ed88e8c7aa8676c5606e286"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/16-后土-8K.png",
+      "group": "gallery",
+      "bytes": 118414156,
+      "sha256": "5cc829223abf67d88e2d80acee9416d1a9478ea8b09283be6bb2569fb1e44f87",
+      "parts": [
+        [
+          "Still-16-8K.png",
+          118414156,
+          "5cc829223abf67d88e2d80acee9416d1a9478ea8b09283be6bb2569fb1e44f87"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/17-风起-8K.png",
+      "group": "gallery",
+      "bytes": 118656199,
+      "sha256": "f6e634196ba03d13f5c298561222fff281b5c15c4a3f5b9793d1fd78e3dbd0af",
+      "parts": [
+        [
+          "Still-17-8K.png",
+          118656199,
+          "f6e634196ba03d13f5c298561222fff281b5c15c4a3f5b9793d1fd78e3dbd0af"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/18-倒悬-8K.png",
+      "group": "gallery",
+      "bytes": 119150036,
+      "sha256": "2838cc76a29df936c7b3cf1b32816122948236b85f581063cee79cf859ed6ce3",
+      "parts": [
+        [
+          "Still-18-8K.png",
+          119150036,
+          "2838cc76a29df936c7b3cf1b32816122948236b85f581063cee79cf859ed6ce3"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/19-点睛-8K.png",
+      "group": "gallery",
+      "bytes": 116192346,
+      "sha256": "3e4119d4abab09d0bf187997d6d16960a258994bdf4cfa0e91db7f1774f5e70b",
+      "parts": [
+        [
+          "Still-19-8K.png",
+          116192346,
+          "3e4119d4abab09d0bf187997d6d16960a258994bdf4cfa0e91db7f1774f5e70b"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/20-龙过两城-8K.png",
+      "group": "gallery",
+      "bytes": 120006177,
+      "sha256": "c38d43118533b641968d4c239c4e7bdb8e3d2d01118c3d01475e58605a79f87f",
+      "parts": [
+        [
+          "Still-20-8K.png",
+          120006177,
+          "c38d43118533b641968d4c239c4e7bdb8e3d2d01118c3d01475e58605a79f87f"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/21-后土临江-8K.png",
+      "group": "gallery",
+      "bytes": 119872997,
+      "sha256": "ea38cbf9f156650946c99ae0520e49c39fa1e52fe3ee1f158112890e32dca62a",
+      "parts": [
+        [
+          "Still-21-8K.png",
+          119872997,
+          "ea38cbf9f156650946c99ae0520e49c39fa1e52fe3ee1f158112890e32dca62a"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/22-重逢-8K.png",
+      "group": "gallery",
+      "bytes": 110569760,
+      "sha256": "0d2f5c5f299735edc75fe260f69c83f8dcfc27d2dbaf7af804e15ce67f02b33d",
+      "parts": [
+        [
+          "Still-22-8K.png",
+          110569760,
+          "0d2f5c5f299735edc75fe260f69c83f8dcfc27d2dbaf7af804e15ce67f02b33d"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/23-留一双筷-8K.png",
+      "group": "gallery",
+      "bytes": 113163933,
+      "sha256": "505ca427a5c6edcb7767d3f07d76222439e7bfb88ca75dd9245b224cf6720e93",
+      "parts": [
+        [
+          "Still-23-8K.png",
+          113163933,
+          "505ca427a5c6edcb7767d3f07d76222439e7bfb88ca75dd9245b224cf6720e93"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/24-一灯归-8K.png",
+      "group": "gallery",
+      "bytes": 105054922,
+      "sha256": "feb26b44753ad37add69b7395385e2b799a291a627a698f116a4e1afcbabfefb",
+      "parts": [
+        [
+          "Still-24-8K.png",
+          105054922,
+          "feb26b44753ad37add69b7395385e2b799a291a627a698f116a4e1afcbabfefb"
+        ]
+      ]
+    },
+    {
+      "path": "film/剧照/两界同天-8K.png",
+      "group": "gallery",
+      "bytes": 165577727,
+      "sha256": "95691aac8c6f5ad5bb4b8cf65ff3e47721fa59edb386ed74b5161ad76b1ac329",
+      "parts": [
+        [
+          "Still-25-8K.png",
+          165577727,
+          "95691aac8c6f5ad5bb4b8cf65ff3e47721fa59edb386ed74b5161ad76b1ac329"
+        ]
+      ]
+    },
+    {
+      "path": "film/原声/一灯归-两界同天.wav",
+      "group": "sound",
+      "bytes": 5760044,
+      "sha256": "b0aefcfd5671960d8124d529db5c62b7adc2c425fc275cb6ab2c30b8e0e627a9",
+      "parts": [
+        [
+          "Sound-01.wav",
+          5760044,
+          "b0aefcfd5671960d8124d529db5c62b7adc2c425fc275cb6ab2c30b8e0e627a9"
+        ]
+      ]
+    },
+    {
+      "path": "film/原声/一灯归-动态海报混音.wav",
+      "group": "sound",
+      "bytes": 4320044,
+      "sha256": "976bb68a4ecaf35a9cfb9804d92e58c93d710e2687045ed382343a3bdd0cf0a6",
+      "parts": [
+        [
+          "Sound-02.wav",
+          4320044,
+          "976bb68a4ecaf35a9cfb9804d92e58c93d710e2687045ed382343a3bdd0cf0a6"
+        ]
+      ]
+    },
+    {
+      "path": "film/原声/一灯归-原创配乐.wav",
+      "group": "sound",
+      "bytes": 138240044,
+      "sha256": "ebf195a50abe6ad642a8a9c17be68af3dfa8046e50adfbfe2d1072d6d60d5c40",
+      "parts": [
+        [
+          "Sound-03.wav",
+          138240044,
+          "ebf195a50abe6ad642a8a9c17be68af3dfa8046e50adfbfe2d1072d6d60d5c40"
+        ]
+      ]
+    },
+    {
+      "path": "film/原声/一灯归-环境与动作音效.wav",
+      "group": "sound",
+      "bytes": 138240044,
+      "sha256": "8959d2b4a2c7c2f2db4057bbf8941d8adfc7513a601caf68e0d12ad6bb9163e8",
+      "parts": [
+        [
+          "Sound-04.wav",
+          138240044,
+          "8959d2b4a2c7c2f2db4057bbf8941d8adfc7513a601caf68e0d12ad6bb9163e8"
+        ]
+      ]
+    },
+    {
+      "path": "film/原声/一灯归-电影混音-5.1.wav",
+      "group": "sound",
+      "bytes": 414720080,
+      "sha256": "f390f37d250eecd2c14d980be9e684f9a44e99a2b55df14f2fbe17f517935802",
+      "parts": [
+        [
+          "Sound-05.wav",
+          414720080,
+          "f390f37d250eecd2c14d980be9e684f9a44e99a2b55df14f2fbe17f517935802"
+        ]
+      ]
+    },
+    {
+      "path": "film/原声/一灯归-电影混音-立体声.wav",
+      "group": "sound",
+      "bytes": 138240044,
+      "sha256": "80ad9715a1a5b383aacfa522342b1c532e99e04afdafcd13a90662f44744836b",
+      "parts": [
+        [
+          "Sound-06.wav",
+          138240044,
+          "80ad9715a1a5b383aacfa522342b1c532e99e04afdafcd13a90662f44744836b"
+        ]
+      ]
+    },
+    {
+      "path": "film/原声/一灯归-耳机空间混音.wav",
+      "group": "sound",
+      "bytes": 138240044,
+      "sha256": "93d62779ba37f9b6ed83c467e180a223419dbb7c4b1ff434166b0dc9514850e7",
+      "parts": [
+        [
+          "Sound-07.wav",
+          138240044,
+          "93d62779ba37f9b6ed83c467e180a223419dbb7c4b1ff434166b0dc9514850e7"
+        ]
+      ]
+    },
+    {
+      "path": "film/原声/一灯归-镜头分解配乐.wav",
+      "group": "sound",
+      "bytes": 17280044,
+      "sha256": "1eea34ea09a619edee55a1a78efe4658165befcf542d0a864d2ee76fbfd638b5",
+      "parts": [
+        [
+          "Sound-08.wav",
+          17280044,
+          "1eea34ea09a619edee55a1a78efe4658165befcf542d0a864d2ee76fbfd638b5"
+        ]
+      ]
+    },
+    {
+      "path": "film/原声/一灯归-预告混音.wav",
+      "group": "sound",
+      "bytes": 17280044,
+      "sha256": "da1e2471b60b32e3c427645926c06755c1efcb7adcc692519f91c8d18bec2bbc",
+      "parts": [
+        [
+          "Sound-09.wav",
+          17280044,
+          "da1e2471b60b32e3c427645926c06755c1efcb7adcc692519f91c8d18bec2bbc"
+        ]
+      ]
+    },
+    {
+      "path": "film/三维道具/一灯归 · 灯河.html",
+      "group": "theatre",
+      "bytes": 27126199,
+      "sha256": "f6c0a2f0d138fb8b3134311274d80946fbc71838e4509d0bd8e8f69228080437",
+      "parts": [
+        [
+          "Lantern.html",
+          27126199,
+          "f6c0a2f0d138fb8b3134311274d80946fbc71838e4509d0bd8e8f69228080437"
+        ]
+      ]
+    },
+    {
+      "path": "film/三维道具/一灯归-朱砂鹤与莲灯.glb",
+      "group": "theatre",
+      "bytes": 18762744,
+      "sha256": "d011ebb7ebc1c7eb783595bafdffdd0db08e527a5490c5a68009fc82ec24ec1a",
+      "parts": [
+        [
+          "Lantern.glb",
+          18762744,
+          "d011ebb7ebc1c7eb783595bafdffdd0db08e527a5490c5a68009fc82ec24ec1a"
+        ]
+      ]
+    },
+    {
+      "path": "film/三维道具/一灯归-朱砂鹤与莲灯.usdz",
+      "group": "theatre",
+      "bytes": 17714614,
+      "sha256": "781482fab1aac800839a36769d11b0d36c51c9a414b75ce2811f2767629fd1bc",
+      "parts": [
+        [
+          "Lantern.usdz",
+          17714614,
+          "781482fab1aac800839a36769d11b0d36c51c9a414b75ce2811f2767629fd1bc"
+        ]
+      ]
+    },
+    {
+      "path": "film/一灯归 · 放映册.html",
+      "group": "theatre",
+      "bytes": 21825182,
+      "sha256": "47ef098a2bbef62754094b778b2ee44b4e08fc1aa3ba709e5bab6084a4bde07e",
+      "parts": [
+        [
+          "Film-Library.html",
+          21825182,
+          "47ef098a2bbef62754094b778b2ee44b4e08fc1aa3ba709e5bab6084a4bde07e"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/Workprints.zip",
+      "group": "samples",
+      "bytes": 1761791054,
+      "sha256": "f0d23a3258de74d821398126154f1b47c2e424bc68c9630bf705bf84711acf28",
+      "parts": [
+        [
+          "Workprints.zip.001",
+          536870912,
+          "b52b547001b8cce826fea1eecf19c776b12e4ed8defb4492eeb0e62187ae4df2"
+        ],
+        [
+          "Workprints.zip.002",
+          536870912,
+          "b3fdcf3a74e55f94b611a1f356dba1b40a40b19df5c2a239575cc91208539947"
+        ],
+        [
+          "Workprints.zip.003",
+          536870912,
+          "bf4a565ed45c31f62f16861caa26f58b282115d1fb70224a0dd947eb3155df0e"
+        ],
+        [
+          "Workprints.zip.004",
+          151178318,
+          "601d238ed3af922e0e4091e32da5c354274a92f2de7b1231331b866b6dbff8cb"
+        ]
+      ]
+    },
+    {
+      "path": "film/中元·一灯归-ProRes-HQ.mov",
+      "group": "master",
+      "bytes": 31141485133,
+      "sha256": "7ab2f3d21bce17de6e1aae039cd712ad234cc906a7f460de9b7e0110bc8769ff",
+      "parts": [
+        [
+          "Film-ProRes.mov.001",
+          536870912,
+          "22d0d330522326342aa96c85f1cf2feeae08b0f4db4155f0c648a35e5e147b75"
+        ],
+        [
+          "Film-ProRes.mov.002",
+          536870912,
+          "c1cf6f631e14db34b569554e5ebdf4ce54e39585b50e66d58f601b71fa53cdd3"
+        ],
+        [
+          "Film-ProRes.mov.003",
+          536870912,
+          "ec38c84501e8689a5b8b9cbcf9b14e9f2ba3a20c58de6c15414354b8aaf30d1a"
+        ],
+        [
+          "Film-ProRes.mov.004",
+          536870912,
+          "544446d62809da4dfae1ef286dd28404d312ac45c32d75a2471e613e8d976e94"
+        ],
+        [
+          "Film-ProRes.mov.005",
+          536870912,
+          "d32fd7bac91abb891c7d785c36eb85203580b1e2c74601157089c2031e53ef89"
+        ],
+        [
+          "Film-ProRes.mov.006",
+          536870912,
+          "4d55131ee20dc36fd495618629c116b5465b062d5fe373f0b9c0ca67b97c249f"
+        ],
+        [
+          "Film-ProRes.mov.007",
+          536870912,
+          "69ce9913d9ec2f671cb247f548756bddff39e0991edc5ed817ba0e54b41af1d2"
+        ],
+        [
+          "Film-ProRes.mov.008",
+          536870912,
+          "6421c688dea3b13038c2f9bae2ed915fabf06feffc6ce297b167a4154f62da52"
+        ],
+        [
+          "Film-ProRes.mov.009",
+          536870912,
+          "058d9153f4a854b71c3d7efd3b1c80ff365900c82f93fb7c534615791278f16c"
+        ],
+        [
+          "Film-ProRes.mov.010",
+          536870912,
+          "95a7e42f7d7be754ab1c57de62c8041ce69f9022148d42675310b9c4dbe61a20"
+        ],
+        [
+          "Film-ProRes.mov.011",
+          536870912,
+          "39778835b9ea56204699236f4cf9b93eed86bb5fb6c3bfbf6b47381302cbd60b"
+        ],
+        [
+          "Film-ProRes.mov.012",
+          536870912,
+          "5c4972ebe876bf62aeb3cdb5d9c5c7a9a20672570f64d5b1a3888ea55cc75a60"
+        ],
+        [
+          "Film-ProRes.mov.013",
+          536870912,
+          "76e43e79fbaee7d8d9b9d5cefa05f6919f8c0a5ac084ce1e7c4895fb83c52f77"
+        ],
+        [
+          "Film-ProRes.mov.014",
+          536870912,
+          "0af4eab14a72648e98a20f2d3f15ff5dbfb69ea03540be9b03b58d5fad33c762"
+        ],
+        [
+          "Film-ProRes.mov.015",
+          536870912,
+          "f1a47a16ea32e012960cc2ca8a83744dfb05931475a26d149ce412525a50f4d3"
+        ],
+        [
+          "Film-ProRes.mov.016",
+          536870912,
+          "167e1a9d548e756d8b8ddbd489b6e6399f4925a05984d4392903607f68784d49"
+        ],
+        [
+          "Film-ProRes.mov.017",
+          536870912,
+          "19ae7693065343d7441dfee3cceb543b8d092ea0872dc1d12a6aae903bd6715f"
+        ],
+        [
+          "Film-ProRes.mov.018",
+          536870912,
+          "4b13f38b7372e0169888fe86721f475f09d0a59dced9db73ef6b26a49dafdae9"
+        ],
+        [
+          "Film-ProRes.mov.019",
+          536870912,
+          "ba75b48b6d6c7bea64290ad9d849eea0b60df96dc350deb9c79b9f820aa66ecf"
+        ],
+        [
+          "Film-ProRes.mov.020",
+          536870912,
+          "0e621a27e743c6c321d3d39ba4298f5998052731f9b242d3aff9a7efbfdb8d4c"
+        ],
+        [
+          "Film-ProRes.mov.021",
+          536870912,
+          "e9195e21d25e0728e14bed5633b8ce6585d4f90d695cf3367a9b493fdae68880"
+        ],
+        [
+          "Film-ProRes.mov.022",
+          536870912,
+          "e3f641963f7cfae78685604fed358e749f90161326b6bfb3eed04aab79b119c5"
+        ],
+        [
+          "Film-ProRes.mov.023",
+          536870912,
+          "2ba310d8d2ad5deb43e2e444952addfaf3d41fcaed11bf9042b6ee2267fd4096"
+        ],
+        [
+          "Film-ProRes.mov.024",
+          536870912,
+          "acc70b11a06570524edf1c6ccf621d498b6601063ea8c88f74a194d267a5efef"
+        ],
+        [
+          "Film-ProRes.mov.025",
+          536870912,
+          "907ef329cc04d3d7047f3a7ef3569fa027df6251bdfcfb52101066e78700f3e3"
+        ],
+        [
+          "Film-ProRes.mov.026",
+          536870912,
+          "418d92e0c354eb44b3ca8e3653f7bddc0520b42d9fc32f438556445a2a7acc3b"
+        ],
+        [
+          "Film-ProRes.mov.027",
+          536870912,
+          "df790818907d6d048cb7815fe11fd972904619c1b908968552054d0a70262f5c"
+        ],
+        [
+          "Film-ProRes.mov.028",
+          536870912,
+          "ac12add38905767dc6612dd258950e2995fef5c6c1be01217599f0f0ecd2a93e"
+        ],
+        [
+          "Film-ProRes.mov.029",
+          536870912,
+          "4628f2d99f8379abbe74fdfec4265b1e56611e5a5f0aa2ce3d6113ba0ce44a69"
+        ],
+        [
+          "Film-ProRes.mov.030",
+          536870912,
+          "721d987050cc7fc7aab771f5be17424a8a0b8b300b3b3a9cd49ea7007e3d5bcb"
+        ],
+        [
+          "Film-ProRes.mov.031",
+          536870912,
+          "c7846abb711ce3d8b6f4800a86b4d946c1105d2f8973348dd7ce67fb59bd058e"
+        ],
+        [
+          "Film-ProRes.mov.032",
+          536870912,
+          "eb6bb3dabcdd587a61356fecad2a56789b418ce1a512729d4d36accb39aac4cf"
+        ],
+        [
+          "Film-ProRes.mov.033",
+          536870912,
+          "3b67b9586cc082c943bf4179db179b0dedefc2b488e036549d9b16fc078c86a2"
+        ],
+        [
+          "Film-ProRes.mov.034",
+          536870912,
+          "4a5ea254da74653fc74a0cfb0fa33220e8c44f6f2ad22c3c0f053ff46e421c89"
+        ],
+        [
+          "Film-ProRes.mov.035",
+          536870912,
+          "66e2185c326c560169aec84b85ce3b587dd0eeed991e8b16dab92ea197bbb5d2"
+        ],
+        [
+          "Film-ProRes.mov.036",
+          536870912,
+          "48c3273b88d4df4967d0252c33aa062a3a9f28391453d04a92075cff0e2e6ffd"
+        ],
+        [
+          "Film-ProRes.mov.037",
+          536870912,
+          "3cfd95f336bb4ef4322b2d6f8ffb3fc31eec12047a550a56209d77bab022154a"
+        ],
+        [
+          "Film-ProRes.mov.038",
+          536870912,
+          "8c07eabe694adc209bff848cddc0d80a71b6583cdf90b9da671ebf4e3fe07c63"
+        ],
+        [
+          "Film-ProRes.mov.039",
+          536870912,
+          "5b367f6d79d8695ef1036e913d6f3d91fdaf56bbace2f2df40bcc5e198d87b46"
+        ],
+        [
+          "Film-ProRes.mov.040",
+          536870912,
+          "8c8d9691f7c5c05efb0036bec0af91e60c4ae8a168ecc1ee0435653160d34203"
+        ],
+        [
+          "Film-ProRes.mov.041",
+          536870912,
+          "9977bb3efd0cda34e39fd54bd5598609c7c1adec3dbce798987e3c41c5646fb2"
+        ],
+        [
+          "Film-ProRes.mov.042",
+          536870912,
+          "73d755410ff052ef94b8034a5966893e96a1bf17ee4d84d3472a3f6b97e41345"
+        ],
+        [
+          "Film-ProRes.mov.043",
+          536870912,
+          "f1cf70dd1bb5e0a90889df2224b67514d09e8a772324f11eb6feba062989ee27"
+        ],
+        [
+          "Film-ProRes.mov.044",
+          536870912,
+          "9eaa535d7357b7ca86dc22b3f96e42657ae7669377a6bcea244274e7ac7d80c6"
+        ],
+        [
+          "Film-ProRes.mov.045",
+          536870912,
+          "156f3c70c25d76ef3c5e465cfbd27c8a59f86534d6b8b7ccad2863ba08535353"
+        ],
+        [
+          "Film-ProRes.mov.046",
+          536870912,
+          "7d9c3628fd8b58b9cf6da72601644e89c3b30b3b2bd7abb310facd1915418430"
+        ],
+        [
+          "Film-ProRes.mov.047",
+          536870912,
+          "dd4ffa2e2143d43473bcf513f0b3f6b7dd45f208c26eda48d9e6fc8ecb394170"
+        ],
+        [
+          "Film-ProRes.mov.048",
+          536870912,
+          "eca489ff06862c9e2c2def3a31618bc32b2bbd6690415b1cb2823e9ca5eeb8df"
+        ],
+        [
+          "Film-ProRes.mov.049",
+          536870912,
+          "612613b4198068460690b789cb7dbb2c1a15aa08b1def1d239198cf01fa8a21c"
+        ],
+        [
+          "Film-ProRes.mov.050",
+          536870912,
+          "e83a66b5ba21b92d02df72ca058ce2a1dff3a7cdcad0cee3bfbf5170a2d3199f"
+        ],
+        [
+          "Film-ProRes.mov.051",
+          536870912,
+          "d2cc6f8af2e0607ff89f2bb211be3b66b5e5957ffea891cef3dc8bb1989aba38"
+        ],
+        [
+          "Film-ProRes.mov.052",
+          536870912,
+          "4815c2dc684b7d22b80637773ecee2e36e0c3adab5994b69d103c117da886301"
+        ],
+        [
+          "Film-ProRes.mov.053",
+          536870912,
+          "5dca2a48329749228afa3c23a1668bd0f18aedd95485d42c063bb3281c224904"
+        ],
+        [
+          "Film-ProRes.mov.054",
+          536870912,
+          "0dea3bba79c6ca5af891187e41b900a6396c0891e4cd7baa6d6a46cf4db3c4da"
+        ],
+        [
+          "Film-ProRes.mov.055",
+          536870912,
+          "bce1e6e758a10e68832f0c5c859c49d33c69c2e919a56119c3a39ee6103e9ff9"
+        ],
+        [
+          "Film-ProRes.mov.056",
+          536870912,
+          "9f7582aa13f86934fb22637abcc5c086da05806bcfac901dbac48b0fbc2a281b"
+        ],
+        [
+          "Film-ProRes.mov.057",
+          536870912,
+          "a02e91f9ba9d83e26786bc9e09df657a2c61729c9a0fca80df8d4be94ee330b6"
+        ],
+        [
+          "Film-ProRes.mov.058",
+          536870912,
+          "19c3c38c147e918da7735c84ee9fb9f25adc53db7849c8f26ac5596fd30fcf54"
+        ],
+        [
+          "Film-ProRes.mov.059",
+          2972237,
+          "294b1614341af3fed9f9bb971e5ff0d27c2f5973714787f1ecec4f8a2d22dc27"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/DCP/YiDengGui_SHR-1_S_ZXX-XX_CN_51_4K_20261220_SMPTE_OV/ASSETMAP.xml",
+      "group": "dcp",
+      "bytes": 1820,
+      "sha256": "1caac1b7952d5897b43b69674d4ef349797d6cada1a631c153b856330c9ac031",
+      "parts": [
+        [
+          "DCP-ASSETMAP.xml",
+          1820,
+          "1caac1b7952d5897b43b69674d4ef349797d6cada1a631c153b856330c9ac031"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/DCP/YiDengGui_SHR-1_S_ZXX-XX_CN_51_4K_20261220_SMPTE_OV/VOLINDEX.xml",
+      "group": "dcp",
+      "bytes": 141,
+      "sha256": "f4ea6ff90be03e180ecb1e06fd4472abcf04c02d46ae7f2bd1b73635e10f88e2",
+      "parts": [
+        [
+          "DCP-VOLINDEX.xml",
+          141,
+          "f4ea6ff90be03e180ecb1e06fd4472abcf04c02d46ae7f2bd1b73635e10f88e2"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/DCP/YiDengGui_SHR-1_S_ZXX-XX_CN_51_4K_20261220_SMPTE_OV/cpl_9b3acbf4-ecbe-4275-8767-b64d8c1b74bf.xml",
+      "group": "dcp",
+      "bytes": 16235,
+      "sha256": "23b6e9513146aa9ef57f36c3e8ae36b21bad618f04f738cb7883a496b58a8f15",
+      "parts": [
+        [
+          "DCP-cpl_9b3acbf4-ecbe-4275-8767-b64d8c1b74bf.xml",
+          16235,
+          "23b6e9513146aa9ef57f36c3e8ae36b21bad618f04f738cb7883a496b58a8f15"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/DCP/YiDengGui_SHR-1_S_ZXX-XX_CN_51_4K_20261220_SMPTE_OV/j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf",
+      "group": "dcp",
+      "bytes": 12919594415,
+      "sha256": "9b923d99529f4153a0eb17b09e0e5896516f7dbbca2c2dda453a749b597b2845",
+      "parts": [
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.001",
+          536870912,
+          "1a87d41405de56802d7a70d8bfcfe3ffade077b6549096faa57597da1ca1328c"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.002",
+          536870912,
+          "2feeb809b4abae8c04efb129ac5f779a71bdff42e7c6a9ffdf5094c359dfd3fa"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.003",
+          536870912,
+          "96a90f6c422ef7bf5b89eecfbf20eed854ef6570048fc3f70e77abf5ac001c04"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.004",
+          536870912,
+          "d250e1f343477807b5f2f43e11cf5fe29ff0175ca8b91c19d708b8b360ce76d5"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.005",
+          536870912,
+          "27bd17898d3d5a1842e01d4e348376e214b100296b481357ecad073020471ea6"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.006",
+          536870912,
+          "7ff33b1649284ddfc039c2a9cc87c08fdc652e7132990e5fbf8b3c351ab19dad"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.007",
+          536870912,
+          "c734e26c78acea815d3af20534f4f47d25c8d40613f38751cca7b19a31c7655d"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.008",
+          536870912,
+          "fdb877c37f49da66a6a5406974abf413f965790ee8f80071b6811e52c551bdbb"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.009",
+          536870912,
+          "ec9db6df75ca374fc26fb7b3c392d0a3a7d389eedf17ffef4044f39b3a3af1a0"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.010",
+          536870912,
+          "a0f54221ac73c9fe02490161af74153eeaaa7126a0cda0e7e21b3dac0f189c8d"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.011",
+          536870912,
+          "ab46f7779feb8b7a3d3992489a4f418c2db0ae025ae36377f094d3b595c071ab"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.012",
+          536870912,
+          "62f40033a0ea258c68d053421c8a9e671d56b7a7eb3bccff11acb46dda50d43d"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.013",
+          536870912,
+          "9253099b4aee94ec5e06054939b637f542e8cded887e445fc7aeb3a9c5b1a4ab"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.014",
+          536870912,
+          "bdab9787ce747cd76ec06a4b1336bcf700ab22189470625c3e564aa9de95e5aa"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.015",
+          536870912,
+          "d6b49feb6aec0bca5a5e287ad8f7cb16527f110c4321e3ed995ca45aec84eb8c"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.016",
+          536870912,
+          "3ed8cf2bc04c78cae6e6b7a7c35894ec9c1dc7ced3f19e521d27856aa8555749"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.017",
+          536870912,
+          "b0f29cf8f0ce174769cb4d320b2fd83c0687b4b7f4648c940f3a19aa4aa3ddc5"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.018",
+          536870912,
+          "2d76bd850020da0db873d78ef482d21365e121405af1ba5c342a67c092fe666c"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.019",
+          536870912,
+          "b95415b69386793dae952e6c90e2ce82c7754e1686019b775a45a015ff44f9be"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.020",
+          536870912,
+          "54333041d9d06daf7bf81158026aaf47966d816dbf2e9bba5a148ab4861c2eb8"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.021",
+          536870912,
+          "03ce1835274135cb0ad1c0c1bafe37af253ffcbf5d7da15c562df59f05b1e5a9"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.022",
+          536870912,
+          "e72881f61d53b3a98f8f696ac89ba3ea05f57dbca041ba97a0a12d9dc3aa720b"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.023",
+          536870912,
+          "fbeeac2aad7a4e07550386f25a5c49515d5829c996cc531fac750ba8f67ef343"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.024",
+          536870912,
+          "f01e83b5f6e2c447e3f1382f4ff5445f28ccb25c96f34dec384b4e52fa95c18d"
+        ],
+        [
+          "DCP-j2c_f1124052-daec-48f3-aad7-dd5828504a32.mxf.025",
+          34692527,
+          "d067949efe546debb4c798d8595546c038a8f515a2dc138a9a4df94b2375936a"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/DCP/YiDengGui_SHR-1_S_ZXX-XX_CN_51_4K_20261220_SMPTE_OV/pcm_579bee8d-371f-4be6-a8c7-a6fda2432c1c.mxf",
+      "group": "dcp",
+      "bytes": 414967246,
+      "sha256": "c87904797d9d77d28cbc41d724ccf533fc682741ac57c43421746a87d051dd7d",
+      "parts": [
+        [
+          "DCP-pcm_579bee8d-371f-4be6-a8c7-a6fda2432c1c.mxf",
+          414967246,
+          "c87904797d9d77d28cbc41d724ccf533fc682741ac57c43421746a87d051dd7d"
+        ]
+      ]
+    },
+    {
+      "path": "delivery/DCP/YiDengGui_SHR-1_S_ZXX-XX_CN_51_4K_20261220_SMPTE_OV/pkl_92e82aaf-9e05-4182-b6ef-67031f7cb0ef.xml",
+      "group": "dcp",
+      "bytes": 8943,
+      "sha256": "643236b3f8e1af3fa21450406544f1009453557cc1c669b7c052581c193fa398",
+      "parts": [
+        [
+          "DCP-pkl_92e82aaf-9e05-4182-b6ef-67031f7cb0ef.xml",
+          8943,
+          "643236b3f8e1af3fa21450406544f1009453557cc1c669b7c052581c193fa398"
+        ]
+      ]
+    }
+  ]
+}
